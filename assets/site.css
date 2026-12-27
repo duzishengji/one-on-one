@@ -542,9 +542,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* Mobile vertical charts & zero-scroll comparison cards */
 .m-flow { display: grid; gap: 8px; }
 .m-flow-step {
-  background: var(--paper-light); border: 2px solid var(--bronze); border-radius: 10px;
+  background: var(--paper-light); color: var(--ink); border: 2px solid var(--bronze); border-radius: 10px;
   padding: 12px 14px; display: flex; align-items: center; gap: 12px;
 }
+.m-flow-step strong { color: var(--ink); font-size: 17.5px; font-weight: 800; font-family: "Noto Serif TC", serif; }
 .m-flow-step--final { background: var(--seal-soft); border-color: var(--seal); }
 .m-flow-num {
   width: 34px; height: 34px; border-radius: 7px; flex-shrink: 0;
