@@ -25,4 +25,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://duzishengji.github.io/one-on-one/sitemap.xml
+Sitemap: https://duzishengji.pages.dev/sitemap.xml
