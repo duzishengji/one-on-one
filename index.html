@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b53824' stroke='%23e0b462' stroke-width='4'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='34' font-weight='900' fill='%23fffdf8' font-family='serif'%3E%E7%8D%A8%3C/text%3E%3C/svg%3E">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="2HElHExcJtvd_FFm6YHVB4a6NrywN0ac6B0_TzaKZv4" />
   <title>獨自升級｜文山區景美・新店安坑國高中一對一補習教學</title>
@@ -22,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;600;700;800;900&family=Noto+Serif+TC:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=20261227b">
+  <link rel="stylesheet" href="assets/site.css?v=20261227c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -925,8 +926,7 @@
         const note = document.getElementById('field-note');
         if (note) {
           const cur = note.value.trim();
-          note.value = /^【費用試算】.*$/m.test(cur) ? cur.replace(/^【費用試算】.*$/m, line) : (cur ? line + '
-' + cur : line);
+          note.value = /^【費用試算】.*$/m.test(cur) ? cur.replace(/^【費用試算】.*$/m, line) : (cur ? line + '\n' + cur : line);
           note.classList.add('is-highlighted');
           setTimeout(() => note.classList.remove('is-highlighted'), 2000);
         }
@@ -983,8 +983,7 @@
           '科目：' + document.getElementById('field-subject').value,
           '方便聯絡時段：' + document.getElementById('field-time').value,
           '需求備註：' + (document.getElementById('field-note').value.trim() || '待討論')
-        ].join('
-');
+        ].join('\n');
         copyWrap.hidden = false;
         statusEl.textContent = '已整理完成，請複製文字或致電 (02) 8661-5550。';
       });
