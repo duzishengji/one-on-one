@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;600;700;800;900&family=Noto+Serif+TC:wght@700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/site.css?v=20261227d">
+  <link rel="stylesheet" href="assets/site.css?v=20261227e">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -142,7 +142,21 @@
         </div>
 
         <!-- 原創五關階梯升級箭頭循環圖 -->
-        <div class="svg-stage-box">
+        <div class="mobile-only" style="margin-bottom:20px;">
+          <div class="m-flow" aria-label="五關升級流程">
+            <div class="m-flow-step"><span class="m-flow-num">壹</span><div><strong>診斷破局</strong><div style="font-size:14.5px;color:var(--ink-sub);font-weight:600;">盤點考卷與漏洞</div></div></div>
+            <div class="m-flow-arrow" aria-hidden="true">↓</div>
+            <div class="m-flow-step"><span class="m-flow-num">貳</span><div><strong>名師配對</strong><div style="font-size:14.5px;color:var(--ink-sub);font-weight:600;">固定上台師資</div></div></div>
+            <div class="m-flow-arrow" aria-hidden="true">↓</div>
+            <div class="m-flow-step"><span class="m-flow-num">參</span><div><strong>量身兵法</strong><div style="font-size:14.5px;color:var(--ink-sub);font-weight:600;">客製自編講義</div></div></div>
+            <div class="m-flow-arrow" aria-hidden="true">↓</div>
+            <div class="m-flow-step"><span class="m-flow-num">肆</span><div><strong>實戰拆招</strong><div style="font-size:14.5px;color:var(--ink-sub);font-weight:600;">邊寫邊訂正破點</div></div></div>
+            <div class="m-flow-arrow" aria-hidden="true">↓</div>
+            <div class="m-flow-step m-flow-step--final"><span class="m-flow-num">伍</span><div><strong style="color:var(--seal);">登頂升級</strong><div style="font-size:14.5px;color:var(--ink);font-weight:700;">主動回饋・持續進階</div></div></div>
+          </div>
+          <div class="m-flow-loop">↺ 診斷 → 教學 → 追蹤 → 調整（持續升級）</div>
+        </div>
+        <div class="svg-stage-box desktop-only">
           <svg class="chart-svg" viewBox="0 0 960 228" role="img" aria-label="過關斬將五關升級階梯箭頭循環圖：第一關診斷破局、第二關名師配對、第三關量身兵法、第四關實戰拆招、第五關登頂升級">
             <defs>
               <marker id="arr-pine" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -324,7 +338,17 @@
         <!-- 原創 6 年升學闖關甘特路線圖 -->
         <div class="gantt-box">
           <h3>國一到高三 6 年升學闖關路線</h3>
-          <svg class="chart-svg" viewBox="0 0 760 244" role="img" aria-label="國一到高三六個年級的升學與課程規劃甘特路線圖">
+          <div class="mobile-only">
+            <div class="m-gantt">
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>國一・築基關</strong></div><div class="m-gantt-bar" style="background:#245a4a;">數學邏輯・讀書習慣</div></div>
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>國二・破壁關</strong></div><div class="m-gantt-bar" style="background:#996d27;">理化幾何關鍵門檻・即時補洞</div></div>
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>國三・會考關</strong></div><div class="m-gantt-bar" style="background:#b53824;">校內段考＋會考 5A 弱科衝刺</div></div>
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>高一・銜接關</strong></div><div class="m-gantt-bar" style="background:#18201d;color:#e0b462;">弭平國高中數理英落差先修</div></div>
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>高二・校排關</strong></div><div class="m-gantt-bar" style="background:#245a4a;">數A／數B・拉升校排拚繁星</div></div>
+              <div class="m-gantt-row"><div class="m-gantt-top"><strong>高三・大考關</strong></div><div class="m-gantt-bar" style="background:#b53824;">鎖定採計科目・學測分科提分</div></div>
+            </div>
+          </div>
+          <svg class="chart-svg desktop-only" viewBox="0 0 760 244" role="img" aria-label="國一到高三六個年級的升學與課程規劃甘特路線圖">
             <g stroke="#d5c6ab" stroke-width="1" stroke-dasharray="4,4">
               <line x1="150" y1="10" x2="150" y2="232"/>
               <line x1="270" y1="10" x2="270" y2="232"/>
@@ -440,7 +464,8 @@
 
         <div class="panel" style="margin-bottom:24px;">
           <h3>三種常見補習方式對照</h3>
-          <div class="table-wrap">
+          <div class="mobile-only"><div class="m-cmp-list"><div class="m-cmp-card"><div class="m-cmp-title">授課比例</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 1 師對 1 生（全程專注）</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 1 師對 1 生</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-no">✕</span> 1 師對多位學生</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">上課進度</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 依學校版本與程度客製</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 可客製調整</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-no">✕</span> 全班固定進度</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">講義教材</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 專屬自編講義＋題庫</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-mid">△</span> 多用坊間參考書</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 統一班級講義</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">發問與訂正</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 邊寫邊即時訂正</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 可隨時提問</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-no">✕</span> 須輪流或等下課</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">師資穩定度</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 固定上台經驗師資</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-mid">△</span> 流動時須重新找</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 固定授課老師</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">學習專注度</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 單純教室・統一收手機</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-mid">△</span> 家中環境較易分心</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-mid">△</span> 易受同儕干擾</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">家長掌握進度</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 課後主動雙向回饋</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-mid">△</span> 視個別老師習慣</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-mid">△</span> 多以段考成績為主</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">合約與彈性</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 完全不綁約・可轉團班</span></div><div class="m-cmp-row"><span class="m-cmp-label">到府家教</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 按堂計費</span></div><div class="m-cmp-row"><span class="m-cmp-label">團體班</span><span class="m-cmp-val"><span class="mark-no">✕</span> 多為整學期預繳</span></div></div></div></div>
+          <div class="table-wrap desktop-only">
             <table class="data-table">
               <thead>
                 <tr>
@@ -506,7 +531,8 @@
 
         <div class="panel">
           <h3>專業授課老師 vs 一般解題老師</h3>
-          <div class="table-wrap">
+          <div class="mobile-only"><div class="m-cmp-list"><div class="m-cmp-card"><div class="m-cmp-title">教學方式</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 主動抓出弱點並安排進度</span></div><div class="m-cmp-row"><span class="m-cmp-label">一般解題</span><span class="m-cmp-val"><span class="mark-mid">△</span> 學生提問才解答</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">知識架構</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 建立完整章節觀念系統</span></div><div class="m-cmp-row"><span class="m-cmp-label">一般解題</span><span class="m-cmp-val"><span class="mark-no">✕</span> 零散單題解法</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">教材來源</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 依程度與版本自編講義</span></div><div class="m-cmp-row"><span class="m-cmp-label">一般解題</span><span class="m-cmp-val"><span class="mark-mid">△</span> 依學生手邊考卷</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">錯題處理</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 回推根本盲點・變式重練</span></div><div class="m-cmp-row"><span class="m-cmp-label">一般解題</span><span class="m-cmp-val"><span class="mark-mid">△</span> 訂正當下答案</span></div></div><div class="m-cmp-card"><div class="m-cmp-title">長期目標</div><div class="m-cmp-row m-cmp-row--hl"><span class="m-cmp-label">獨自升級</span><span class="m-cmp-val"><span class="mark-yes">✓</span> 獨立解題與自主學習</span></div><div class="m-cmp-row"><span class="m-cmp-label">一般解題</span><span class="m-cmp-val"><span class="mark-mid">△</span> 看懂眼前題目</span></div></div></div></div>
+          <div class="table-wrap desktop-only">
             <table class="data-table">
               <thead>
                 <tr>
@@ -555,7 +581,32 @@
         <!-- 原創親師生雙向回饋箭頭循環圖 -->
         <div class="panel">
           <h3>家長端 ⇄ 學生端雙向回饋機制</h3>
-          <svg class="chart-svg" viewBox="0 0 880 236" role="img" aria-label="老師、家長端與學生端雙向學習回饋箭頭圖">
+          <div class="mobile-only">
+            <div class="m-fb-stack">
+              <div class="m-fb-box">
+                <h4>家長端掌握（主動回報）</h4>
+                <ul>
+                  <li>✓ 目前卡關的學習問題</li>
+                  <li>✓ 本次課程教學重點</li>
+                  <li>✓ 孩子的課堂專注表現</li>
+                  <li>✓ 已改善盲點與下階段目標</li>
+                  <li>✓ 家長在家可以如何協助</li>
+                </ul>
+              </div>
+              <div class="m-fb-mid">⇅ 雙向持續追蹤 ⇅</div>
+              <div class="m-fb-box m-fb-box--seal">
+                <h4>學生端掌握（明確下一步）</h4>
+                <ul>
+                  <li>✓ 了解自己目前程度落點</li>
+                  <li>✓ 確認已經掌握哪些觀念</li>
+                  <li>✓ 列出待補強的關鍵題型</li>
+                  <li>✓ 明確的課後練習與複習方向</li>
+                  <li>✓ 看見自己的階段性進步</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <svg class="chart-svg desktop-only" viewBox="0 0 880 236" role="img" aria-label="老師、家長端與學生端雙向學習回饋箭頭圖">
             <rect x="12" y="14" width="380" height="206" rx="14" fill="#e4f1ec" stroke="#245a4a" stroke-width="2.2"/>
             <rect x="28" y="28" width="108" height="30" rx="6" fill="#245a4a"/>
             <text x="82" y="48" text-anchor="middle" fill="#fffdf8" font-size="15" font-weight="800">家長端掌握</text>
@@ -664,7 +715,14 @@
               <span>／每小時（60 分鐘）</span>
             </div>
 
-            <svg class="chart-svg" viewBox="0 0 430 120" role="img" aria-label="常見方案費用參考：1次90分鐘2250元、4次9000元、8次18000元">
+            <div class="mobile-only">
+              <div class="m-rate-bars">
+                <div class="m-rate-item"><div class="m-rate-top"><span>單次 90 分鐘</span><span>NT$ 2,250</span></div><div class="m-rate-track"><div class="m-rate-fill" style="width:28%;background:#245a4a;"></div></div></div>
+                <div class="m-rate-item"><div class="m-rate-top"><span>月 4 堂（6hr）</span><span>NT$ 9,000</span></div><div class="m-rate-track"><div class="m-rate-fill" style="width:60%;background:#996d27;"></div></div></div>
+                <div class="m-rate-item"><div class="m-rate-top"><span>月 8 堂（12hr）</span><span style="color:var(--seal);">NT$ 18,000</span></div><div class="m-rate-track"><div class="m-rate-fill" style="width:100%;background:#b53824;"></div></div></div>
+              </div>
+            </div>
+            <svg class="chart-svg desktop-only" viewBox="0 0 430 120" role="img" aria-label="常見方案費用參考：1次90分鐘2250元、4次9000元、8次18000元">
               <text x="0" y="22" fill="#171a17" font-size="14.5" font-weight="800">單次 90 分鐘</text>
               <rect class="anim-bar" x="122" y="8" width="60" height="20" rx="4" fill="#245a4a"/>
               <text x="190" y="23" fill="#171a17" font-size="15" font-weight="800">NT$ 2,250</text>
